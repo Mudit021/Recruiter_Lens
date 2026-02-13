@@ -1,7 +1,11 @@
 # RecruiterLens 
 
 <div align="center">
-  <video src="recording.mp4" width="800" controls="controls"></video>
+  <video src="https://github.com/user-attachments/assets/9a684191-0952-465b-bead-31a02602944e" width="800" controls="controls"></video>
+  
+
+
+
 </div>
 
 **See your GitHub profile through a Recruiter's eyes.**
@@ -110,4 +114,5 @@ RecruiterLens/
 *   **Activity (15%):** Have you coded recently? Gaps > 90 days are flagged.
 *   **Impact (15%):** Do you have stars? Social proof validates your skills.
 *   **Specialization (10%):** Do you focus on specific languages, or is your profile too scattered?
+
 *   *(Remaining 40% is a base score adjusted by the quality of the above metrics)* 
