@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecruiterLens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="theme-switch">
+        <button id="theme-toggle" onclick="toggleTheme()">🌞 Light Mode</button>
+    </div>
+
+    <div class="container">
+        <h1>RecruiterLens</h1>
+        <p>See your GitHub profile through a Recruiter's eyes in 2 minutes!</p>
+
+        <div class="input-group">
+            <input type="text" id="username" placeholder="Enter GitHub Username" aria-label="GitHub Username">
+            <button onclick="analyze()">Analyze</button>
+        </div>
+
+        <div id="result"></div>
+
+        <div class="history-section">
+            <h4 style="color: var(--text-light); text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; margin-bottom: 1rem;">Recent Analyses</h4>
+            <div id="history-list" class="history-list"></div>
+        </div>
+    </div>
+ 
+<script src="script.js"></script>
+</body>
+</html>
